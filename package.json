@@ -1,0 +1,60 @@
+{
+  "name": "windai-mcp",
+  "version": "1.0.0",
+  "description": "WindAI MCP Server — AI-powered wind resource assessment tools for Claude, ChatGPT, and other AI assistants. Get wind speed estimates, capacity factors, and energy production predictions for any location on Earth.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "windai-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "echo 'Already built'"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wind-energy",
+    "wind-assessment",
+    "wind-speed",
+    "capacity-factor",
+    "renewable-energy",
+    "ai-tools",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "energy",
+    "weather",
+    "climate"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Energy Transitions AI",
+    "url": "https://windai.tech"
+  },
+  "homepage": "https://windai.tech",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/umedpaliwal/windai-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/umedpaliwal/windai-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
